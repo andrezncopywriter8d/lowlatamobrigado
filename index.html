@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ensaladas en Frasco - Pedido confirmado</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell" aria-labelledby="page-title">
+      <header class="brand">
+        <p class="brand-name">ensaladas</p>
+        <p class="brand-subtitle">EN FRASCO</p>
+      </header>
+
+      <section class="status-bar" aria-label="Estado del pedido">
+        <span class="status-icon" aria-hidden="true">✓</span>
+        <p><strong>¡Pedido confirmado!</strong> Tu acceso está siendo preparado.</p>
+      </section>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <h1 id="page-title">¡Gracias por tu compra!</h1>
+          <p class="hero-lead">Tu acceso a Ensaladas en Frasco estará listo en unos minutos.</p>
+          <p class="hero-body">
+            En breve recibirás un correo con tus datos de acceso y podrás entrar al webapp desde
+            cualquier dispositivo.
+          </p>
+          <span class="complete-pill">
+            <span aria-hidden="true">✓</span>
+            Compra completada
+          </span>
+        </div>
+
+        <div class="hero-art" aria-label="Mockups del webapp Ensaladas en Frasco">
+          <div class="mockup-laptop" role="img" aria-label="Notebook mostrando el plan de 21 días">
+            <div class="laptop-screen">
+              <div class="app-top">
+                <span class="menu-line" aria-hidden="true"></span>
+                <div>
+                  <strong>ensaladas</strong>
+                  <small>EN FRASCO</small>
+                </div>
+              </div>
+              <div class="app-content">
+                <div class="plan-copy">
+                  <strong>Tu plan 21 días</strong>
+                  <span>Elige una receta y prepara tus frascos.</span>
+                  <button type="button">Comenzar plan</button>
+                </div>
+                <img src="./assets/product-jar.png" alt="Ensalada en frasco" />
+              </div>
+              <div class="progress-card">
+                <span>Progreso semanal</span>
+                <strong>3 de 21 días completados</strong>
+                <i aria-hidden="true"></i>
+              </div>
+              <div class="week-row">
+                <article>
+                  <img src="./assets/product-jar.png" alt="" />
+                  <span>Semana 1</span>
+                </article>
+                <article>
+                  <img src="./assets/product-jar.png" alt="" />
+                  <span>Semana 2</span>
+                </article>
+                <article>
+                  <img src="./assets/product-jar.png" alt="" />
+                  <span>Semana 3</span>
+                </article>
+              </div>
+            </div>
+            <div class="laptop-base" aria-hidden="true"></div>
+          </div>
+
+          <div class="mockup-phone" role="img" aria-label="Smartphone mostrando recetas semanales">
+            <div class="phone-screen">
+              <div class="phone-brand">
+                <strong>ensaladas</strong>
+                <small>EN FRASCO</small>
+              </div>
+              <h3>Semana 1</h3>
+              <article>
+                <div>
+                  <strong>Día 1</strong>
+                  <span>Ensalada Mediterránea</span>
+                </div>
+                <img src="./assets/product-jar.png" alt="" />
+              </article>
+              <article>
+                <div>
+                  <strong>Día 2</strong>
+                  <span>Pollo & Quinoa</span>
+                </div>
+                <img src="./assets/product-jar.png" alt="" />
+              </article>
+              <article>
+                <div>
+                  <strong>Día 3</strong>
+                  <span>Crunch Verde</span>
+                </div>
+                <img src="./assets/product-jar.png" alt="" />
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="next-steps" aria-labelledby="next-title">
+        <div class="section-title">
+          <span></span>
+          <h2 id="next-title">¿Qué hacer ahora?</h2>
+          <span></span>
+        </div>
+
+        <div class="step-grid">
+          <article class="step-card">
+            <span class="step-number">1</span>
+            <span class="step-icon mail" aria-hidden="true"></span>
+            <h3>Revisa tu correo</h3>
+            <p>Te enviaremos tu acceso en unos minutos.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">2</span>
+            <span class="step-icon laptop" aria-hidden="true"></span>
+            <h3>Accede al webapp</h3>
+            <p>Entra con tus datos y explora tus recetas.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">3</span>
+            <span class="step-icon leaf" aria-hidden="true"></span>
+            <h3>Empieza hoy</h3>
+            <p>Comienza por Semana 1 y prepara tus primeros frascos.</p>
+          </article>
+        </div>
+
+        <div class="actions" aria-label="Acciones principales">
+          <a
+            class="btn btn-primary"
+            href="https://app.nutriinteligente.site/"
+            aria-label="Acceder a mi webapp"
+          >
+            Acceder a mi webapp <span aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-secondary" href="#" aria-label="Revisar mi correo">
+            <span class="mini-mail" aria-hidden="true"></span>
+            Revisar mi correo
+          </a>
+        </div>
+      </section>
+
+      <section class="order-card" aria-labelledby="order-title">
+        <div class="order-heading">
+          <span aria-hidden="true">✦</span>
+          <h2 id="order-title">Tu pedido incluye</h2>
+          <span aria-hidden="true">✦</span>
+        </div>
+
+        <div class="included-grid">
+          <article class="included-item product">
+            <img src="./assets/product-jar.png" alt="Producto Ensaladas en Frasco" />
+            <div>
+              <h3>Ensaladas en Frasco</h3>
+              <p>Plan 21 días completo con recetas, guías y preparaciones.</p>
+            </div>
+          </article>
+          <article class="included-item">
+            <span class="line-icon gift" aria-hidden="true"></span>
+            <div>
+              <h3>Bonos activados</h3>
+              <p>Todos los bonos que elegiste ya están listos para ti.</p>
+            </div>
+          </article>
+          <article class="included-item">
+            <span class="line-icon screen" aria-hidden="true"></span>
+            <div>
+              <h3>Acceso digital</h3>
+              <p>Acceso inmediato y disponible desde cualquier dispositivo.</p>
+            </div>
+          </article>
+          <article class="included-item">
+            <span class="line-icon support" aria-hidden="true"></span>
+            <div>
+              <h3>Soporte dedicado</h3>
+              <p>Estamos aquí para ayudarte en todo momento.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="order-note">
+          <span aria-hidden="true">⊛</span>
+          Si agregaste el Mini Pack o bonos extras, ya quedaron vinculados a tu cuenta.
+        </p>
+      </section>
+
+      <section class="feature-grid" aria-label="Beneficios del pedido">
+        <article>
+          <span class="line-icon compass" aria-hidden="true"></span>
+          <h3>100% digital</h3>
+          <p>Sin esperas ni envíos físicos.</p>
+        </article>
+        <article>
+          <span class="line-icon bolt" aria-hidden="true"></span>
+          <h3>Acceso inmediato</h3>
+          <p>En minutos tendrás todo listo para ti.</p>
+        </article>
+        <article>
+          <span class="line-icon shield" aria-hidden="true"></span>
+          <h3>Compra protegida</h3>
+          <p>Tus datos y compra están seguros.</p>
+        </article>
+        <article>
+          <span class="line-icon devices" aria-hidden="true"></span>
+          <h3>Disponible en tu webapp</h3>
+          <p>Accede donde quieras, tablet o celular.</p>
+        </article>
+      </section>
+
+      <section class="email-help" aria-labelledby="email-title">
+        <div class="email-icon" aria-hidden="true">
+          <span></span>
+        </div>
+        <div class="email-copy">
+          <h2 id="email-title">¿No ves el correo?</h2>
+          <p>
+            Revisa spam, promociones o papelera. A veces los correos pueden tardar unos minutos en
+            llegar.
+          </p>
+        </div>
+        <img
+          class="email-art"
+          src="./assets/support-salad.png"
+          alt="Ensalada en frasco sobre una mesa"
+        />
+      </section>
+
+      <footer class="footer-note">
+        <p>Gracias por dar este paso hacia tu bienestar. Estamos felices de acompañarte.</p>
+      </footer>
+    </main>
+  </body>
+</html>
